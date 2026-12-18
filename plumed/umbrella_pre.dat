@@ -1,0 +1,14 @@
+# Template. Substitute the values from the matching table before use.
+protein: GROUP ATOMS=1-13154
+WHOLEMOLECULES ENTITY0=protein
+FIT_TO_TEMPLATE STRIDE=1 REFERENCE=reference.pdb TYPE=OPTIMAL
+head: GROUP ATOMS=@ATOMS@
+head_com: COM ATOMS=head
+refpos: FIXEDATOM AT=@XYZ@
+d: DISTANCE ATOMS=refpos,head_com COMPONENTS
+RESTRAINT ...
+   ARG=d.x,d.y,d.z
+   AT=0.0,0.0,0.0
+   KAPPA=@K@,@K@,@K@
+...
+PRINT ARG=* STRIDE=50 FILE=PRE FMT=%8.4f

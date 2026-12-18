@@ -1,3 +1,3 @@
-# Preserve exact bytes used by SHA256SUMS, including source line endings.
+# Preserve the recorded line endings and exact bytes of the input files.
 * -text
 *.gz binary
