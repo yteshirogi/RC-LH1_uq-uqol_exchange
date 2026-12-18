@@ -1,0 +1,3 @@
+# Preserve exact bytes used by SHA256SUMS, including source line endings.
+* -text
+*.gz binary
