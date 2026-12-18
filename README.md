@@ -6,7 +6,7 @@ Simulation inputs and analysis scripts for ubiquinone (UQ) and ubiquinol (UQH₂
 
 | Directory | Contents |
 | --- | --- |
-| [top/](top/) | Preparation and local layout of starting structures and topologies |
+| [top/](top/) | Starting structures, GROMACS topologies, force-field includes, index groups and alignment references |
 | [mdp/](mdp/) | GROMACS parameters for conventional MD, string calculations, umbrella sampling and unbiased MD |
 | [plumed/](plumed/) | PLUMED templates, atom selections and window definitions |
 | [string/](string/) | Path pruning and mean UQ and UQH₂ pathways |
@@ -16,4 +16,4 @@ Simulation inputs and analysis scripts for ubiquinone (UQ) and ubiquinol (UQH₂
 
 ## License
 
-[MIT](LICENSES/MIT.txt) covers code, PLUMED templates and repository configuration. [CC BY 4.0](LICENSES/CC-BY-4.0.txt) covers numerical settings, paths, tables and documentation. See [LICENSE](LICENSE) for details.
+[MIT](LICENSES/MIT.txt) covers code, PLUMED templates and repository configuration. [CC BY 4.0](LICENSES/CC-BY-4.0.txt) covers numerical settings, paths, tables and documentation. The [molecular inputs](top/) retain their respective terms. See [LICENSE](LICENSE) for details.

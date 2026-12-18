@@ -1,28 +1,31 @@
-# Starting structures and topologies
+# Initial structures and topologies
 
-Store the starting coordinates and matching topology together in each system directory. The repository distributes this guide only under `top/`. Molecular inputs are excluded from Git because permission to redistribute the third-party files has not been established.
+Each system directory contains its GROMACS topology, matching force-field includes and index groups. The four conventional MD systems also include their starting coordinates.
 
-## Local layout
+## Conventional MD
 
-All paths below are relative to `top/`. Each directory also contains its own `toppar/` and `index.ndx.gz`. Preserve the relative include paths when staging a run.
+| System | Starting coordinates | Topologies | Supporting files |
+| --- | --- | --- | --- |
+| [abay](quinone/abay/) | [abay.gro.gz](quinone/abay/abay.gro.gz) | [fftkangle.top](quinone/abay/fftkangle.top) · [standard.top](quinone/abay/standard.top) | [toppar/](quinone/abay/toppar/) · [index.ndx.gz](quinone/abay/index.ndx.gz) |
+| [a3ay3](quinone/a3ay3/) | [a3ay3.gro.gz](quinone/a3ay3/a3ay3.gro.gz) | [fftkangle.top](quinone/a3ay3/fftkangle.top) · [standard.top](quinone/a3ay3/standard.top) | [toppar/](quinone/a3ay3/toppar/) · [index.ndx.gz](quinone/a3ay3/index.ndx.gz) |
+| [abolayol](quinol/abolayol/) | [abolayol.gro.gz](quinol/abolayol/abolayol.gro.gz) | [fftkangle.top](quinol/abolayol/fftkangle.top) · [standard.top](quinol/abolayol/standard.top) | [toppar/](quinol/abolayol/toppar/) · [index.ndx.gz](quinol/abolayol/index.ndx.gz) |
+| [a3olay3ol](quinol/a3olay3ol/) | [a3olay3ol.gro.gz](quinol/a3olay3ol/a3olay3ol.gro.gz) | [fftkangle.top](quinol/a3olay3ol/fftkangle.top) · [standard.top](quinol/a3olay3ol/standard.top) | [toppar/](quinol/a3olay3ol/toppar/) · [index.ndx.gz](quinol/a3olay3ol/index.ndx.gz) |
 
-| System directory | Starting coordinates | Topology |
-| --- | --- | --- |
-| `quinone/abay/` | `abay.gro.gz` | `fftkangle.top` or `standard.top` |
-| `quinone/a3ay3/` | `a3ay3.gro.gz` | `fftkangle.top` or `standard.top` |
-| `quinol/abolayol/` | `abolayol.gro.gz` | `fftkangle.top` or `standard.top` |
-| `quinol/a3olay3ol/` | `a3olay3ol.gro.gz` | `fftkangle.top` or `standard.top` |
-| `quinone/uq/` | Separately equilibrated UQ endpoints at Q<sub>B</sub> and Q<sub>Y</sub> | `system.top` |
-| `quinol/uqol/` | Separately equilibrated UQH₂ endpoints at Q<sub>B</sub> and Q<sub>Y</sub> | `system.top` |
+Select the topology for the parameter series listed in [stages.tsv](../mdp/stages.tsv). Both series use the same starting coordinates for a given system.
 
-For conventional MD, select the topology for the series in [stages.tsv](../mdp/stages.tsv). For the two pathway systems, supply the matching weighted `reference.pdb` and prepare the four endpoint structures separately. Expand compressed files in a separate run directory.
+## String, umbrella sampling and unbiased MD
 
-## Preparing a system
+| System | Topology | Alignment reference | Supporting files |
+| --- | --- | --- | --- |
+| [UQ](quinone/uq/) | [system.top](quinone/uq/system.top) | [reference.pdb](quinone/uq/reference.pdb) | [toppar/](quinone/uq/toppar/) · [index.ndx.gz](quinone/uq/index.ndx.gz) |
+| [UQH₂](quinol/uqol/) | [system.top](quinol/uqol/system.top) | [reference.pdb](quinol/uqol/reference.pdb) | [toppar/](quinol/uqol/toppar/) · [index.ndx.gz](quinol/uqol/index.ndx.gz) |
 
-Use the matched system files from an authorized archive when available. The steps below describe how to build an independent model. Reproducing the original fitted parameters and equilibrated structures requires additional study-specific inputs.
+The reference PDBs define the protein alignment. The equilibrated Q<sub>B</sub> and Q<sub>Y</sub> endpoint coordinates for these two systems are outside this release.
 
-1. Start from the biological dimer of [7VOR](https://www.rcsb.org/structure/7VOR) and compare [7VOT](https://www.rcsb.org/structure/7VOT) for ligand placement. Check missing residues, pigments, lipid occupancy, metal coordination and protonation. Keep Q<sub>A</sub> oxidized. Model UQ-10 and neutral UQH₂-10 separately.
-2. Review the [CHARMM-GUI terms](https://www.charmm-gui.org/?doc=license_cgui). Obtain [CHARMM parameters](https://mackerell.umaryland.edu/charmm_ff.shtml) under the applicable terms. Use CHARMM36m protein, compatible lipid and ion parameters and TIP3P water. Obtain or independently validate the ligand, cofactor and nonheme iron terms, including fitted angles. [ffTK](https://www.ks.uiuc.edu/Research/vmd/plugins/fftk/) can support parameter fitting.
-3. Build a POPC bilayer with [Membrane Builder](https://www.charmm-gui.org/?doc=demo&id=membrane_builder&lesson=2), approximately 25.6 × 25.6 × 14.1 nm with 0.15 M KCl and charge neutralization. Export a matched GROMACS topology, include tree, coordinates and index groups. Check atom order and restraints with `gmx grompp`. Remap every selection if the model changes.
+Both archived reference PDBs contain 13,154 atom records. The carbonyl carbon of Ser54 in chain M and the iron atom share serial number 5205. Serial 13154 is absent. Check the mapping before using these serials as unique atom identifiers.
 
-Continue with the [simulation and analysis instructions](../USAGE.md).
+Keep each topology with its own `toppar/` directory. See the [simulation and analysis instructions](../USAGE.md) for the run settings.
+
+## Terms of use
+
+The molecular files retain their original notices and applicable third-party terms. The repository’s MIT and CC BY 4.0 licenses cover the materials listed in [LICENSE](../LICENSE). See the [CHARMM-GUI license](https://www.charmm-gui.org/?doc=license_cgui) and [CHARMM force-field information](https://mackerell.umaryland.edu/charmm_ff.shtml).

@@ -53,8 +53,10 @@ All paths are relative to the repository root. A single * in a path
 matches within one path component. ** matches zero or more directories.
 The two license texts retain their own terms.
 
-No rights are granted here to third-party materials such as CHARMM-GUI
-outputs, CHARMM or CGenFF parameter files, external software, or molecular
-systems obtained or rebuilt separately. Their respective terms apply.
-Local molecular files under top/ are excluded. This notice
-does not change any rights provided by law or by third-party licensors.
+Molecular inputs in top/quinone/ and top/quinol/ are excluded from the
+MIT and CC BY 4.0 grants above. They retain their original notices and
+applicable terms. These include CHARMM-GUI outputs, converted force-field
+parameters and system-specific files. See top/README.md for sources.
+
+This notice does not change any rights provided by law or by third-party
+licensors.

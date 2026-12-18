@@ -1,7 +1,4 @@
-# Only the preparation guide is public under top/.
-/top/*
-!/top/README.md
-# Also protect local inputs from older layouts.
+# Local work files and inputs from earlier layouts.
 /topology/
 /structure/
 /work/
@@ -26,3 +23,13 @@ __pycache__/
 *.py[cod]
 .DS_Store
 *~
+
+# Track the distributed system inputs under top/ only.
+/top/**
+!/top/**/
+!/top/README.md
+!/top/*/*/*.top
+!/top/*/*/toppar/*.itp
+!/top/*/*/*.gro.gz
+!/top/*/*/index.ndx.gz
+!/top/*/*/reference.pdb
