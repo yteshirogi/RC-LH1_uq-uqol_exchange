@@ -1,0 +1,72 @@
+Licensing for RC-LH1_uq-uqol_exchange
+======================================
+
+Copyright (c) 2026 RC-LH1_uq-uqol_exchange contributors
+
+The license depends on the file. Each category below covers the original
+contributions that the contributors have the right to license. The two
+licenses apply to separate materials. They are not alternatives for a
+single file.
+
+Code and PLUMED instructions — MIT
+----------------------------------
+
+The MIT License in LICENSES/MIT.txt applies to the following files:
+
+* All Python scripts (*.py), .gitignore and .gitattributes.
+* The PLUMED input files and templates in the following locations:
+
+    string/*/smd/**/*.dat
+    string/*/restraint/*.dat
+    string/*/pre_*.dat.in
+    string/*/swarms_*.dat
+    umbrella/**/*.dat
+    unbiased/**/*.dat
+
+Keep the copyright and permission notices as required by the MIT License.
+The MIT grant for the software does not change the license of data that
+the software reads or writes.
+
+Research data and documentation — CC BY 4.0
+--------------------------------------------
+
+The Creative Commons Attribution 4.0 International Public License in
+LICENSES/CC-BY-4.0.txt applies to the following materials to the extent
+that copyright or similar rights apply:
+
+* Numerical paths and pruning data:
+
+    string/*/paths/*.dat
+    string/*/pruning/*.dat
+    string/*/mfep_last40.dat
+
+* All TSV tables, mdp_settings.json and SHA256SUMS.
+* The Markdown documentation (*.md) and CITATION.cff.
+
+For attribution when sharing licensed material, credit the project
+contributors, retain applicable notices, link to the source and license,
+and indicate changes. One suggested credit is:
+
+    RC-LH1_uq-uqol_exchange contributors (2026).
+    RC–LH1 quinone transport simulations.
+    https://github.com/yteshirogi/RC-LH1_uq-uqol_exchange
+    CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+    Indicate any modifications alongside this credit.
+
+Individual facts, numerical values and other elements outside the scope
+of the licensed rights remain free of restrictions under this license.
+The scholarly citation requested in CITATION.cff is separate from the
+license conditions.
+
+Scope and third-party materials
+-------------------------------
+
+All paths are relative to the repository root. A single * in a path
+matches within one path component. ** matches zero or more directories.
+The two license texts retain their own terms.
+
+No rights are granted here to third-party materials such as CHARMM-GUI
+outputs, CHARMM or CGenFF parameter files, external software, or molecular
+systems obtained or rebuilt separately. Their respective terms apply.
+See REUSE.md for the provenance and redistribution review. This notice
+does not change any rights provided by law or by third-party licensors.

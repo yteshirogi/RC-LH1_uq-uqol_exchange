@@ -4,7 +4,7 @@ These inputs describe molecular dynamics of ubiquinone (UQ) and ubiquinol (UQH�
 
 **What is included.** This repository provides the study protocols, run settings, PLUMED inputs, numerical paths, window and trajectory mappings, and workflow scripts. It supports offline checks and command planning without a molecular system. To start MD you must supply six prepared systems locally. The 487 system files and 154 original GROMACS run controls are excluded from the public package. The latter can be generated from the recorded settings with the command below.
 
-[Obtain or rebuild the systems](#obtain-or-rebuild-the-systems) · [Protocol](METHODS.md) · [Validation](VALIDATION.md) · [Reuse decisions and sources](REUSE.md) · [Public file checksums](SHA256SUMS)
+[Obtain or rebuild the systems](#obtain-or-rebuild-the-systems) · [Protocol](METHODS.md) · [Validation](VALIDATION.md) · [Reuse decisions and sources](REUSE.md) · [Public file checksums](SHA256SUMS) · [Citation](#how-to-cite) · [Licenses](#licenses)
 
 > **For maintainers.** A working folder can contain private files ignored by Git. Do not upload the working folder, a Finder archive of it, or a CHARMM-GUI job archive. Share only reviewed files listed in `SHA256SUMS` and the checksum file itself. Check the staged contents and history before pushing. Never force-add local inputs.
 
@@ -105,6 +105,21 @@ Use an empty work root for a new run. Keep the same root for dependent steps. Ex
 
 **Reproducibility boundary.** This package preserves the input conditions and the study's sampled window definitions. A new simulation generates new microscopic states and may follow a different path. The string setup helper reconstructs missing historical steps and records how the archived image selections enter the calculation. See [the string protocol](METHODS.md#2-string-method) before running large jobs. No published timeseries or free energy estimator is bundled.
 
-## Attribution and reuse
+## How to cite
 
-Consult [the redistribution review](REUSE.md) for source-specific terms and [CHARMM-GUI citation guidance](https://www.charmm-gui.org/?doc=citations) for the relevant modules. Cite the structural study, the force fields, the tools and the parameter sources actually used. Document any changes to the study models and procedures.
+If you use these protocols or data in your research, please cite the repository and report the commit you used. GitHub's **Cite this repository** menu uses [CITATION.cff](CITATION.cff) to provide the citation in APA and BibTeX formats.
+
+> Teshirogi, Y., & Terada, T. (2026). *RC–LH1 quinone transport simulations* [Computer software and research data]. GitHub. https://github.com/yteshirogi/RC-LH1_uq-uqol_exchange
+
+Please also cite the structural study, force fields, software and parameter sources you actually use. See the [CHARMM-GUI citation guidance](https://www.charmm-gui.org/?doc=citations) for the relevant modules.
+
+## Licenses
+
+| Material | License |
+| --- | --- |
+| Python scripts, repository configuration and PLUMED instructions and templates | [MIT](LICENSES/MIT.txt) |
+| Numerical paths, pruning results, run settings, tables, documentation and citation metadata | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
+
+Use the [file-by-file scope and attribution guidance](LICENSE) to distinguish PLUMED instructions from numerical paths. Both use the `.dat` extension. When sharing CC-licensed material, credit the contributors, retain applicable notices, link to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and indicate any changes.
+
+These licenses cover the contributors' own material. Separately obtained molecular systems, third-party force fields and external tools remain subject to their own terms. See [REUSE.md](REUSE.md) for details.

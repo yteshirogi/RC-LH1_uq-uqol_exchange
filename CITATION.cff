@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use the simulation workflow or pathway data, please cite this repository and report the commit used."
+type: software
+title: "RC–LH1 quinone transport simulations"
+authors:
+  - family-names: Teshirogi
+    given-names: Yosuke
+  - family-names: Terada
+    given-names: Tohru
+date-released: "2026-12-18"
+repository-code: "https://github.com/yteshirogi/RC-LH1_uq-uqol_exchange"
+url: "https://github.com/yteshirogi/RC-LH1_uq-uqol_exchange"
+abstract: >-
+  Simulation protocols, PLUMED inputs, pathway coordinates and sampling
+  tables for ubiquinone and ubiquinol exchange in the photosynthetic
+  RC–LH1 supercomplex of Rhodobacter sphaeroides. The workflow covers
+  conventional molecular dynamics, the string method with swarms of
+  trajectories, umbrella sampling and unbiased trajectories from
+  individual path images.
+keywords:
+  - RC-LH1
+  - ubiquinone
+  - ubiquinol
+  - molecular dynamics
+  - string method
+  - umbrella sampling
+# MIT covers code and PLUMED instructions. CC BY 4.0 covers data and
+# documentation. See LICENSE for file-level scope. A CFF license list
+# would imply a choice of licenses for the same material.
