@@ -29,7 +29,7 @@ that copyright or similar rights apply:
 
 * Numerical paths in string/mfep_*.dat.
 * All TSV tables and reconstructed GROMACS run settings in mdp/**/*.mdp.
-* README.md and CITATION.cff.
+* README.md, USAGE.md, top/README.md and CITATION.cff.
 
 For attribution when sharing licensed material, credit the project
 contributors, retain applicable notices, link to the source and license,
@@ -56,5 +56,5 @@ The two license texts retain their own terms.
 No rights are granted here to third-party materials such as CHARMM-GUI
 outputs, CHARMM or CGenFF parameter files, external software, or molecular
 systems obtained or rebuilt separately. Their respective terms apply.
-The local topology/ and structure/ folders are excluded. This notice
+Local molecular files under top/ are excluded. This notice
 does not change any rights provided by law or by third-party licensors.

@@ -1,4 +1,7 @@
-# Local molecular inputs. Do not publish these directories.
+# Only the preparation guide is public under top/.
+/top/*
+!/top/README.md
+# Also protect local inputs from older layouts.
 /topology/
 /structure/
 /work/
