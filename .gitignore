@@ -30,6 +30,6 @@ __pycache__/
 !/top/README.md
 !/top/*/*/*.top
 !/top/*/*/toppar/*.itp
-!/top/*/*/*.gro.gz
-!/top/*/*/index.ndx.gz
+!/top/*/*/*.gro
+!/top/*/*/index.ndx
 !/top/*/*/reference.pdb

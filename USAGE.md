@@ -4,7 +4,7 @@ Prepare the [starting structures and topologies](top/README.md) for each system.
 
 ## Simulation inputs
 
-**Conventional MD.** Follow [stages.tsv](mdp/stages.tsv) in row order for one system and series. Paths in this table are relative to `mdp/`. Select the matching `fftkangle.top` or `standard.top`. These series use different iron parameters. The former supplied the distance traces and the latter the hydrogen-bond and interaction-energy analyses. Use the last GRO from the source stage, retain velocities when continuing, and supply the initial reference and index when flagged. Apply the replica 3 override where present. Each replica has ten successive 50 ns production segments. Minimize before equilibration and inspect any preprocessing warnings.
+**Conventional MD.** Choose the matching GRO and TOP files in [top/](top/README.md), for example `abay.gro` and `abay.top`. Use the `index.ndx` in the same directory. In [stages.tsv](mdp/stages.tsv), select the system and the `fftkangle` series and follow the rows in order. Paths in the table are relative to `mdp/`. The `standard` rows document a separate iron parameterization whose topology is no longer distributed here. Use the last GRO from the source stage, retain velocities when continuing, and supply the initial reference and index when flagged. Apply the replica 3 override where present. Each replica has ten successive 50 ns production segments. Minimize before equilibration and inspect any preprocessing warnings.
 
 **PLUMED.** Use GROMACS with PLUMED support. Align the recorded L/M/H unit (atoms 1–13154) to `reference.pdb`. Copy a template into the run directory and replace every applicable token before use.
 
