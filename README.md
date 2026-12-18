@@ -1,4 +1,4 @@
-# RC–LH1 quinone exchange
+# RC–LH1 ubiquinone/ubiquinol exchange
 
 Simulation inputs and analysis scripts for ubiquinone (UQ) and ubiquinol (UQH₂) exchange in the *Rhodobacter sphaeroides* RC–LH1 complex.
 
