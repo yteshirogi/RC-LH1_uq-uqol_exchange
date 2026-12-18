@@ -22,8 +22,6 @@ Select the topology for the parameter series listed in [stages.tsv](../mdp/stage
 
 The reference PDBs define the protein alignment. The equilibrated Q<sub>B</sub> and Q<sub>Y</sub> endpoint coordinates for these two systems are outside this release.
 
-Both archived reference PDBs contain 13,154 atom records. The carbonyl carbon of Ser54 in chain M and the iron atom share serial number 5205. Serial 13154 is absent. Check the mapping before using these serials as unique atom identifiers.
-
 Keep each topology with its own `toppar/` directory. See the [simulation and analysis instructions](../USAGE.md) for the run settings.
 
 ## Terms of use
